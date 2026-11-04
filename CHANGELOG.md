@@ -4,6 +4,12 @@
 
 ## [Unreleased]
 
+## [0.7.1]
+
+### Changes
+
+- Added support for PyCharm 2026.3
+
 ## [0.7.0]
 
 ### Changes
